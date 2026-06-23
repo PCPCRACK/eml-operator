@@ -1,8 +1,7 @@
 # EML como Operador de Sheffer Continuo
-### Análisis Formal de Universalidad
+### Análisis Formal
 
 > **Proyecto Final — Matemáticas Discretas II**  
-> Universidad Nacional de Colombia · Junio 2026
 
 ---
 
@@ -189,7 +188,7 @@ print(f"4 * 5 = {np.exp(np.log(x) + np.log(y))}")  # 20.0
 
 ## Conexión con Matemáticas Discretas II
 
-Este proyecto conecta directamente con los siguientes temas del curso:
+Este proyecto conecta directamente con los siguientes temas:
 
 - **Árboles binarios** — toda expresión EML es un árbol binario completo
 - **Gramáticas formales** — `S → 1 | eml(S,S)` es una gramática libre de contexto
