@@ -24,13 +24,10 @@ Es el análogo continuo de la compuerta **NAND** en lógica booleana: así como 
 
 ```
 eml-sheffer/
-├── README.md                  ← Este archivo
-├── verificacion_eml.py        ← Script de verificación numérica
-├── reporte/
-│   ├── Reporte_EML.pdf        ← Reporte técnico (PDF)
-│   └── Reporte_EML.docx       ← Reporte técnico (Word)
-└── presentacion/
-    └── EML_Propuesta.pptx     ← Presentación de propuesta
+├── README.md                  
+├── verificacion_eml.py        
+├── Reporte_EML.pdf
+
 ```
 
 ---
